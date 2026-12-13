@@ -1,34 +1,54 @@
 # Jinchen Luo's home page
-*Computer Science Undergraduate @ UC San Diego*
 
-[LinkedIn](www.linkedin.com/in/jinchen-luo-77b41a206)
-[Email](jil545@ucsd.edu)
+*Computer Science Undergraduate at UC San Diego · La Jolla, CA*
+
+[Email](mailto:ericluo070611@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jinchen-luo) · [GitHub](https://github.com/EricLuo-0706)
+
+[View résumé (PDF)](Jinchen%20Luo%20Resume%2020261212.pdf) · <a href="Jinchen%20Luo%20Resume%2020261212.pdf" download="Jinchen-Luo-Resume.pdf">Download résumé</a>
+
 ## About me
-Hi, I'm Jinchen (Eric) Luo, a first-year computer science undergraduate at the University of California, San Diego. I'm deeply passionate about computer hardware, neural networks, and efficient computing. I approach my academic and professional work as a meticulous planner, valuing structure, organization, and proactive time management. 
+
+Hi, I'm Jinchen (Eric) Luo! I'm studying computer science at the University of California, San Diego. I'm interested in computer hardware, neural networks, and making computing more efficient, whether that means getting an LLM to run faster or understanding how a memory allocator works.
+
+I'm a planner by nature. I like having a structure, keeping things organized, and thinking ahead when I'm working on something.
 
 ## Education
-**University of California, San Diego**
-*B.S. in Computer Science*
 
-  **Current Coursework:** Systems Programming, Discrete Mathematics, The Making of the Modern World (MMW sequence).
+I'm working toward a **B.S. in Computer Science at UC San Diego**, with graduation expected in **June 2029**. My coursework includes algorithms, data structures, systems programming, and computer organization. I'm also part of Eleanor Roosevelt College's Provost Honors Program and a recipient of the Triton Scholars Award.
 
-## Technical Projects
-- **System programming**
-  - Pish (Custom Shell): Developed a custom UNIX-like shell in C, focusing on the implementation of built-in commands, memory allocation, and robust command history management.
-  - vmalloc: Developed a malloc() style memory allocator in C, providing vminit, vmalloc, and vmfree to manage block headers/footers, splitting, and allocation flags.
-- **EMG-Based Sign Language Translator:** Collaborated on a hands-on hardware project with the Triton NeuroTech group, working to translate electromyography signals into text. Achieved a detection accuracy of 80% through a customized convolutional neural network (CNN). 
-- **Spiking Neural Network comparison Research:** [Advancements in Image Classification: Comparing Spiking, Convolutional, and Artificial Neural Networks](https://nhsjs.com/wp-content/uploads/2024/07/Advancements-in-Image-Classification-Comparing-Spiking-Convolutional-and-Artificial-Neural-Network.pdf)
-  - Authored an extensive academic research paper exploring the capabilities of Spiking Neural Networks (SNNs) by comparing their image classification performance against traditional Artificial Neural Networks (ANNs) and Convolutional Neural Networks (CNNs) using both static and neuromorphic event-driven datasets.
-  - Designed and conducted three experiments on standard commercial hardware to see if the theoretical power efficiencies of SNNs hold up outside of specialized neuromorphic chips.
-  - Findings demonstrated that while SNNs achieved comparable accuracy to traditional models, they consumed 142% more power and 128% more memory during training, highlighting that true SNN efficiency likely requires dedicated neuromorphic hardware.
+## What I've been working on
 
-## Skills
-- **Languages:** C, C++, Java, Python
-- **Frameworks:** Pytorch, Numpy, Pandas
-- **Tools:** Latex, Linux Environments
+I currently tutor **CSE 29 at UC San Diego**, helping students work through C, memory allocation, shell use, and Git in weekly labs and discussions.
 
-## Leadership & Extracurriculars
-- **Head Boy (High School):** Represented the student body, gaining valuable experience in leadership, conflict resolution, and mediating between students and administration.
-- **Hobbies:** When I'm not studying or coding, I enjoy playing badminton, cooking with my family, and gaming (Counter-Strike, sim racing, Cities: Skylines).
+Over summer 2026, I interned at **Kuai Shang Yun in Shanghai**, working on Hive, a platform for managing and deploying digital employees. I built chat and file upload features and worked on LLM inference infrastructure using SGLang and LiteLLM. That included improving cluster throughput by 66% and helping migrate from vLLM to SGLang without downtime.
 
-Lewis Hamilton for world championship this year
+## Projects & research
+
+### EMG-based sign language translator
+
+With **Triton NeuroTech**, I worked on a prototype that translates muscle signals into sign language text. We used MindRove hardware to collect electromyography (EMG) signals and a convolutional neural network to classify them, reaching 90% identification accuracy. I also compared CNNs with Random Forest and Support Vector Machine models.
+
+### Spiking neural networks
+
+Through the **Lumiere Research Program**, I studied how spiking neural networks compare with conventional neural networks for image classification, with mentorship from a UCL PhD researcher. I wanted to see whether their theoretical efficiency benefits held up on everyday hardware.
+
+In my experiments, SNNs achieved comparable accuracy but used more energy and memory during training, suggesting that realizing their efficiency benefits depends on dedicated neuromorphic hardware. You can read the paper here: [Advancements in Image Classification: Comparing Spiking, Convolutional, and Artificial Neural Networks](https://nhsjs.com/wp-content/uploads/2024/07/Advancements-in-Image-Classification-Comparing-Spiking-Convolutional-and-Artificial-Neural-Network.pdf).
+
+### Systems programming
+
+I've also built a couple of projects in C:
+
+- **Pish:** A custom UNIX-like shell with built-in commands and command history management.
+- **vmalloc:** A malloc-style memory allocator with block headers and footers, block splitting, and allocation tracking.
+
+## Tools I use
+
+I work with **Python, C, C++, Java, and JavaScript**, along with tools and libraries including PyTorch, snnTorch, NumPy, Pandas, Docker, SGLang, and LiteLLM. I'm also comfortable in Linux environments and use LaTeX for writing.
+
+## Outside of CS
+
+When I'm not studying or coding, I enjoy playing badminton, building PCs, cooking with my family, and gaming. Some of my favorites are Counter-Strike, sim racing, and Cities: Skylines.
+
+In high school, I served as Head Boy, representing the student body and helping mediate between students and the administration. It gave me experience listening to different perspectives and working through disagreements.
+
+And yes, I'm still rooting for Lewis Hamilton.
